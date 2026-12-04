@@ -1,0 +1,308 @@
+{
+  "case_id": "fictional-bench",
+  "mode": "create",
+  "evidence_policy": "checked",
+  "base": "template.pptx",
+  "audience": "Lab peers who know filtering but have not seen this test",
+  "goal": "Explain the paired comparison and choose what to test before changing the default filter",
+  "success_criteria": [
+    {
+      "check": "Explain why both filters have the same denominator.",
+      "slides": [
+        1,
+        2
+      ]
+    },
+    {
+      "check": "State both usable counts and name the next test.",
+      "slides": [
+        2,
+        3
+      ]
+    }
+  ],
+  "claim_ceiling": "Describe the paired counts for one bench session. Repeat testing is needed before changing the default.",
+  "audience_profile": {
+    "prior_knowledge": [
+      "Signal filtering"
+    ],
+    "assumptions": [
+      "Lab peers have not seen this specific bench session."
+    ],
+    "priorities": [
+      "Understand the paired comparison",
+      "Choose the next test"
+    ],
+    "likely_objections": [
+      "Do the counts show which individual windows changed status?"
+    ],
+    "background_seconds": 25,
+    "glossary": {
+      "usable window": "A window whose peak can be located against its reference label."
+    },
+    "evidence_depth": "Show paired design, aggregate counts, and the one-session limit."
+  },
+  "slide_count": 3,
+  "duration_seconds": 180,
+  "qa_reserve_seconds": 30,
+  "sources": {
+    "bench": "source.md"
+  },
+  "deferred_content": [
+    {
+      "topic": "Individual window transitions",
+      "reason": "Only aggregate counts were supplied.",
+      "destination": "Q&A",
+      "evidence_id": "E2"
+    }
+  ],
+  "pages": [
+    {
+      "role": "opening",
+      "visual": "Title slide. Define usability and the shared 12-window comparison in the notes.",
+      "layout": [
+        0,
+        0
+      ],
+      "bindings": {
+        "0": "A paired test of signal filters",
+        "1": "Lab update · fictional example"
+      },
+      "claim": "Settings A and B were evaluated on the same windows",
+      "seconds": 25,
+      "notes": "We want to keep more signal windows usable. Both settings were applied to the same 12 windows. A usable window is one whose peak can be located against the preassigned reference label.",
+      "transition": "With that criterion fixed, compare the usable window counts.",
+      "selection_reason": "Define the outcome and pairing before showing the comparison.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "locator_check": {
+            "kind": "text",
+            "quote": "Two filtering settings were tested on the same 12 signal windows"
+          },
+          "limit": "One bench session",
+          "source": "bench",
+          "locator": "Setup",
+          "supports": "Shared windows and definition of usability",
+          "strength": "reported protocol"
+        }
+      ],
+      "audience_takeaway": "Both filters were tested on the same 12 windows under one outcome definition.",
+      "read_pause_seconds": 3
+    },
+    {
+      "role": "result",
+      "visual": "Editable table from E2. Compare the usable counts and read the common denominator.",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "Setting B retained more usable windows",
+        "1": {
+          "rows": [
+            [
+              "Setting",
+              "Usable windows",
+              "Total windows"
+            ],
+            [
+              "A",
+              "7",
+              "12"
+            ],
+            [
+              "B",
+              "10",
+              "12"
+            ]
+          ]
+        }
+      },
+      "claim": "B retained 10 of 12 windows and A retained 7 of 12",
+      "seconds": 65,
+      "notes": "Compare the second column. A retained seven windows and B retained ten. The denominator is identical because the test reuses the same windows. This is a three-window difference within this session and does not quantify run-to-run variability.",
+      "transition": "Choosing a default requires evidence about variation across sessions.",
+      "selection_reason": "Keep counts and denominators visible together.",
+      "evidence": [
+        {
+          "evidence_id": "E2",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| B | 10 | 12 |"
+          },
+          "limit": "Aggregate counts from one session",
+          "source": "bench",
+          "locator": "Table 1, rows A and B",
+          "supports": "Setting A 7/12, setting B 10/12, difference 10 − 7 = 3 windows",
+          "strength": "descriptive observation"
+        },
+        {
+          "evidence_id": "E2A",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| A | 7 | 12 |"
+          },
+          "limit": "Aggregate counts from one session",
+          "source": "bench",
+          "locator": "Table 1, row A",
+          "supports": "A retained 7 of 12 windows.",
+          "strength": "descriptive observation"
+        },
+        {
+          "evidence_id": "E2H",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| Setting | Usable windows | Total windows |"
+          },
+          "limit": "Aggregate counts from one session",
+          "source": "bench",
+          "locator": "Table 1, header",
+          "supports": "Identifies condition, usable count, and total count.",
+          "strength": "descriptive observation"
+        }
+      ],
+      "audience_takeaway": "B retained 10 usable windows and A retained 7 in the same session.",
+      "read_pause_seconds": 12,
+      "fact_bindings": [
+        {
+          "evidence_id": "E2H",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "E2H",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "E2H",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 3
+          }
+        },
+        {
+          "evidence_id": "E2A",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "E2A",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "E2A",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 3
+          }
+        },
+        {
+          "evidence_id": "E2",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 3,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "E2",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 3,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "E2",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 3,
+            "column": 3
+          }
+        }
+      ]
+    },
+    {
+      "role": "conclusion",
+      "visual": "Editable text. Lead with the one-session limit before describing the repeat test.",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "A new session is the next test",
+        "1": "Observed in one indoor session\nRepeat the paired comparison in additional sessions\nKeep the same definition of a usable window"
+      },
+      "claim": "The result warrants repeat testing before changing the default",
+      "seconds": 60,
+      "notes": "Separate the measured result from the decision. The source reports only one session and no statistical test. In a follow-up, retain the same reference procedure and compare settings in additional sessions.",
+      "selection_reason": "Close with the decision the lab needs to make.",
+      "evidence": [
+        {
+          "evidence_id": "E3",
+          "locator_check": {
+            "kind": "text",
+            "quote": "No between-session evaluation or statistical test was performed."
+          },
+          "limit": "Between-session variability was not evaluated",
+          "source": "bench",
+          "locator": "Limits and Setup",
+          "supports": "Evidence is limited to a single session and provides no statistical test",
+          "strength": "reported limitation; proposed follow-up"
+        }
+      ],
+      "audience_takeaway": "Retest across sessions before choosing a default filter.",
+      "read_pause_seconds": 8
+    }
+  ],
+  "qa": [
+    {
+      "slide": 2,
+      "question": "Do we know which windows were rescued by switching to B?",
+      "answer": "Table 1 provides aggregate counts only. Individual window outcomes would be needed.",
+      "boundary": "A net difference in counts does not identify paired transitions.",
+      "evidence": "E2 · bench · Table 1",
+      "evidence_ids": [
+        "E2"
+      ],
+      "audience_concern": "Whether the aggregate comparison shows the identities of changed windows."
+    }
+  ],
+  "story_review": "linked",
+  "delivery_timing": {}
+}

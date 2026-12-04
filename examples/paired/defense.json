@@ -1,0 +1,423 @@
+{
+  "audience": "Thesis panel familiar with experiment design, unfamiliar with this dryer.",
+  "goal": "Identify the scheduling contribution, judge the paired evidence, and state limits on inference.",
+  "success_criteria": [
+    {
+      "check": "Identify the control contribution and the paired comparison design.",
+      "slides": [
+        1,
+        2
+      ]
+    },
+    {
+      "check": "Restate both energy differences and explain why they do not prove transfer.",
+      "slides": [
+        3,
+        4
+      ]
+    }
+  ],
+  "audience_profile": {
+    "prior_knowledge": [
+      "Experimental controls, paired comparisons"
+    ],
+    "priorities": [
+      "Contribution",
+      "Fairness",
+      "Generalization"
+    ],
+    "likely_objections": [
+      "Why is baseline fair?",
+      "Can you extrapolate to production?"
+    ],
+    "background_seconds": 27,
+    "glossary": {
+      "pilot line": "The single smaller-scale experimental dryer system."
+    },
+    "evidence_depth": "Both strata and scope."
+  },
+  "deferred_content": [
+    {
+      "topic": "Detailed instrumentation proposal",
+      "reason": "Helpful for future work rather than required for the comparative claim.",
+      "destination": "Q&A"
+    }
+  ],
+  "pages": [
+    {
+      "role": "opening",
+      "layout": [
+        0,
+        0
+      ],
+      "bindings": {
+        "0": "The contribution is a change in fan timing",
+        "1": "Thesis defense · pilot study"
+      },
+      "claim": "The contribution changes fan timing on existing dryer hardware and tests the resulting energy use.",
+      "audience_takeaway": "The contribution changes fan timing on existing dryer hardware and tests the resulting energy use.",
+      "selection_reason": "Identify the methodological increment and the measurement before presenting data.",
+      "visual": "Editable text in template.",
+      "notes": "The practical problem is reducing electricity per drying batch while holding product moisture at the existing target. The change is in how the fan is scheduled around the high-moisture phase. The heater and fan hardware are shared. The claim tested here is the observed energy difference under this pilot comparison.",
+      "transition": "The design determines how far we can attribute the difference.",
+      "seconds": 27,
+      "read_pause_seconds": 3,
+      "evidence": [
+        {
+          "evidence_id": "HARDWARE",
+          "source": "study",
+          "locator": "Problem and method",
+          "supports": "Schedule changes timing using existing hardware.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "The experimental schedule used the same heater and hardware but shifted fan speed around the high-moisture phase."
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        },
+        {
+          "evidence_id": "OBJECTIVE",
+          "source": "study",
+          "locator": "Problem and method",
+          "supports": "Energy is the outcome and target moisture is the operating constraint.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "The goal was to reduce electricity per batch while holding product moisture at the existing target."
+          },
+          "strength": "reported",
+          "limit": "One pilot line."
+        }
+      ]
+    },
+    {
+      "role": "method",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "The two controls were paired within feedstock lots",
+        "1": "16 feedstock lots\nSame nominal load and moisture target\nRun order alternated"
+      },
+      "claim": "The paired design compares controls within lots under the same nominal operating targets.",
+      "audience_takeaway": "The paired design compares controls within lots under the same nominal operating targets.",
+      "selection_reason": "Make comparison fairness explicit before asking listeners to interpret the table.",
+      "visual": "Editable text in template.",
+      "notes": "For each of sixteen feedstock lots, one batch used baseline fixed control and one used the new schedule. Nominal load and the moisture target stayed the same, and run order alternated. Pairing helps address variation among lots. The reported estimates are still descriptive: the paper did not provide confidence intervals.",
+      "transition": "Now compare energy within each moisture category.",
+      "seconds": 28,
+      "read_pause_seconds": 4,
+      "evidence": [
+        {
+          "evidence_id": "METHOD",
+          "source": "study",
+          "locator": "Problem and method",
+          "supports": "Paired design; order alternated.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "For each of 16 feedstock lots, one baseline batch and one scheduled batch used the same nominal load and target moisture. Run order was alternated."
+          },
+          "strength": "reported observation or method",
+          "limit": "Same nominal load does not establish exact equality."
+        },
+        {
+          "evidence_id": "NO_CI",
+          "source": "study",
+          "locator": "Problem and method",
+          "supports": "Uncertainty intervals were not reported.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "The estimate is descriptive. No confidence intervals were reported."
+          },
+          "strength": "reported",
+          "limit": "One pilot line."
+        }
+      ]
+    },
+    {
+      "role": "result",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "The measured difference was larger at typical moisture",
+        "1": {
+          "rows": [
+            [
+              "Feedstock condition",
+              "Fixed fan (kWh)",
+              "Scheduled fan (kWh)"
+            ],
+            [
+              "Typical moisture",
+              "120",
+              "108"
+            ],
+            [
+              "High moisture",
+              "128",
+              "125"
+            ]
+          ]
+        }
+      },
+      "claim": "The pilot showed a 12 kWh gap at typical moisture and a 3 kWh gap at high moisture.",
+      "audience_takeaway": "The pilot showed a 12 kWh gap at typical moisture and a 3 kWh gap at high moisture.",
+      "selection_reason": "Show both strata so the panel can judge the strength and boundaries of the contribution.",
+      "visual": "Editable table, electricity in kWh per batch; compare within each condition before comparing the two differences.",
+      "notes": "Read across each row. At typical moisture the comparison was 120 versus 108 kilowatt-hours per batch. At high moisture it was 128 versus 125. Those are changes of twelve and three. The paper describes these differences without uncertainty intervals, so the gap between strata is descriptive and needs independent verification.",
+      "transition": "Close by specifying what the pilot establishes and what remains open.",
+      "seconds": 38,
+      "read_pause_seconds": 9,
+      "evidence": [
+        {
+          "evidence_id": "HEADER",
+          "source": "study",
+          "locator": "Table 1, header",
+          "supports": "Defines conditions and comparison groups, in kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| Feedstock condition | Fixed fan (kWh) | Scheduled fan (kWh) |"
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        },
+        {
+          "evidence_id": "TYPICAL",
+          "source": "study",
+          "locator": "Table 1, typical-moisture row",
+          "supports": "Observed 120 versus 108 kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| Typical moisture | 120 | 108 |"
+          },
+          "strength": "reported observation or method",
+          "limit": "Descriptive group values with no confidence intervals."
+        },
+        {
+          "evidence_id": "HIGH",
+          "source": "study",
+          "locator": "Table 1, high-moisture row",
+          "supports": "Observed 128 versus 125 kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| High moisture | 128 | 125 |"
+          },
+          "strength": "reported observation or method",
+          "limit": "Descriptive group values with no confidence intervals."
+        },
+        {
+          "evidence_id": "NO_CI",
+          "source": "study",
+          "locator": "Problem and method",
+          "supports": "Uncertainty intervals were not reported.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "The estimate is descriptive. No confidence intervals were reported."
+          },
+          "strength": "reported",
+          "limit": "One pilot line."
+        },
+        {
+          "evidence_id": "ENERGYUNIT",
+          "source": "study",
+          "locator": "Table 1 heading",
+          "supports": "Measurement unit and denominator.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "Table 1. Electricity per batch (kWh)"
+          },
+          "strength": "reported",
+          "limit": "One pilot line."
+        }
+      ],
+      "fact_bindings": [
+        {
+          "evidence_id": "HEADER",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "HEADER",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "HEADER",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 3
+          }
+        },
+        {
+          "evidence_id": "TYPICAL",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "TYPICAL",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "TYPICAL",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 3
+          }
+        },
+        {
+          "evidence_id": "HIGH",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 3,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "HIGH",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 3,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "HIGH",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 3,
+            "column": 3
+          }
+        }
+      ]
+    },
+    {
+      "role": "conclusion",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "The evidence supports a pilot-line claim",
+        "1": "Mean product moisture met the target\nMoisture spread unreported\nProduction-line transfer remains open"
+      },
+      "claim": "The observed pilot benefit warrants production-line validation before any general claim.",
+      "audience_takeaway": "The observed pilot benefit warrants production-line validation before any general claim.",
+      "selection_reason": "Make the scientific scope and missing validation explicit.",
+      "visual": "Editable text in template.",
+      "notes": "Mean final moisture met the target in both controls, but the spread and absolute moisture values were not reported. The pilot also observed a speed ceiling without isolating its role. I interpret the schedule as a promising control change in this line, with transfer and batch stability left for a production-line trial.",
+      "transition": "",
+      "seconds": 27,
+      "read_pause_seconds": 6,
+      "evidence": [
+        {
+          "evidence_id": "MOISTURE",
+          "source": "study",
+          "locator": "Product and operational limits",
+          "supports": "Mean met target, spread was not reported.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "Mean final product moisture met the target under both controls in both strata. Between-batch spread and absolute moisture values were not reported."
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        },
+        {
+          "evidence_id": "LIMIT",
+          "source": "study",
+          "locator": "Product and operational limits",
+          "supports": "Observed fan-speed ceiling. Causation was not established.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "During high-moisture runs the new schedule reached a fan-speed limit, but the study did not isolate the cause of the smaller energy difference."
+          },
+          "strength": "reported observation or method",
+          "limit": "Causal role unknown."
+        },
+        {
+          "evidence_id": "SCOPE",
+          "source": "study",
+          "locator": "Product and operational limits",
+          "supports": "No full-scale validation.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "Data came from one pilot line; a full-scale trial has not been run."
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "slide": 2,
+      "audience_concern": "Comparison fairness",
+      "question": "What makes the baseline comparison fair?",
+      "answer": "The study paired by lot, used the same nominal target, and alternated run order.",
+      "boundary": "This reduces some variation but does not establish identical batch conditions.",
+      "evidence": "METHOD · Problem and method",
+      "evidence_ids": [
+        "METHOD"
+      ]
+    },
+    {
+      "slide": 4,
+      "audience_concern": "Transferability",
+      "question": "Can the benefit be assumed on a production line?",
+      "answer": "The study reports results from one pilot line.",
+      "boundary": "An independent production-line trial with moisture spread and paired energy is needed.",
+      "evidence": "SCOPE · Product and operational limits",
+      "evidence_ids": [
+        "SCOPE"
+      ]
+    }
+  ],
+  "case_id": "fictional-drying-paired",
+  "mode": "create",
+  "evidence_policy": "checked",
+  "story_review": "linked",
+  "delivery_timing": {},
+  "base": "template.pptx",
+  "slide_count": 4,
+  "duration_seconds": 150,
+  "qa_reserve_seconds": 30,
+  "sources": {
+    "study": "source.md"
+  },
+  "claim_ceiling": "Descriptive, one pilot line; no established cause, confidence interval, or full-scale transfer."
+}

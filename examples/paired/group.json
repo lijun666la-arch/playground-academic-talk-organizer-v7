@@ -1,0 +1,360 @@
+{
+  "audience": "Lab peers familiar with the pilot dryer, deciding how to spend the next batch runs.",
+  "goal": "Choose the next high-moisture measurements and explain which uncertainty they address.",
+  "success_criteria": [
+    {
+      "check": "Identify the high-moisture difference and the unresolved operating signal.",
+      "slides": [
+        2,
+        3
+      ]
+    },
+    {
+      "check": "State the three measurements to log before choosing a rollout decision.",
+      "slides": [
+        4
+      ]
+    }
+  ],
+  "audience_profile": {
+    "prior_knowledge": [
+      "Existing dryer, target moisture, batch scheduling"
+    ],
+    "priorities": [
+      "Next run",
+      "Operational risks"
+    ],
+    "likely_objections": [
+      "Can we blame the speed ceiling?",
+      "Which measurements change the decision?"
+    ],
+    "background_seconds": 27,
+    "glossary": {},
+    "evidence_depth": "High-moisture counts and observable mechanism clue."
+  },
+  "deferred_content": [
+    {
+      "topic": "Typical-moisture values",
+      "reason": "Helpful comparison if questioned; does not determine the next condition.",
+      "destination": "Q&A",
+      "evidence_id": "TYPICAL"
+    }
+  ],
+  "pages": [
+    {
+      "role": "opening",
+      "layout": [
+        0,
+        0
+      ],
+      "bindings": {
+        "0": "The next trial should target high-moisture lots",
+        "1": "Lab meeting · planned follow-up"
+      },
+      "claim": "The next decision is whether to prioritize tests of fan-speed saturation at high moisture.",
+      "audience_takeaway": "The next decision is whether to prioritize tests of fan-speed saturation at high moisture.",
+      "selection_reason": "Start with the decision the lab needs to make before allocating batches.",
+      "visual": "Editable text in template.",
+      "notes": "Today we need to choose which batches to run next. The schedule changed fan speed around the high-moisture phase with the same hardware. The most useful next result is whether the smaller observed saving at high moisture repeats, and what the fan is doing during those batches.",
+      "transition": "Start with the observed energy gap at high moisture.",
+      "seconds": 27,
+      "read_pause_seconds": 3,
+      "evidence": [
+        {
+          "evidence_id": "HARDWARE",
+          "source": "study",
+          "locator": "Problem and method",
+          "supports": "Schedule changes timing using existing hardware.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "The experimental schedule used the same heater and hardware but shifted fan speed around the high-moisture phase."
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        },
+        {
+          "evidence_id": "HIGH",
+          "source": "study",
+          "locator": "Table 1, high-moisture row",
+          "supports": "Observed 128 versus 125 kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| High moisture | 128 | 125 |"
+          },
+          "strength": "reported observation or method",
+          "limit": "Descriptive group values with no confidence intervals."
+        }
+      ]
+    },
+    {
+      "role": "result",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "High-moisture savings were modest",
+        "1": {
+          "rows": [
+            [
+              "Feedstock condition",
+              "Fixed fan (kWh)",
+              "Scheduled fan (kWh)"
+            ],
+            [
+              "High moisture",
+              "128",
+              "125"
+            ]
+          ]
+        }
+      },
+      "claim": "At high moisture the recorded energy difference was 3 kWh per batch.",
+      "audience_takeaway": "At high moisture the recorded energy difference was 3 kWh per batch.",
+      "selection_reason": "Show the operational risk first. The typical-moisture row is moved to Q&A.",
+      "visual": "Editable table, electricity in kWh per batch; read fixed and scheduled values on the same row.",
+      "notes": "Read across the high-moisture row. Fixed control used 128 kilowatt-hours per batch and scheduled control used 125. The difference is three for this pilot comparison. These are aggregate values and the study gave no interval, so treat this as the condition to investigate rather than a reliable saving.",
+      "transition": "Next, separate the operating clue from the cause.",
+      "seconds": 32,
+      "read_pause_seconds": 8,
+      "evidence": [
+        {
+          "evidence_id": "HEADER",
+          "source": "study",
+          "locator": "Table 1, header",
+          "supports": "Defines conditions and comparison groups, in kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| Feedstock condition | Fixed fan (kWh) | Scheduled fan (kWh) |"
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        },
+        {
+          "evidence_id": "HIGH",
+          "source": "study",
+          "locator": "Table 1, high-moisture row",
+          "supports": "Observed 128 versus 125 kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| High moisture | 128 | 125 |"
+          },
+          "strength": "reported observation or method",
+          "limit": "Descriptive group values with no confidence intervals."
+        },
+        {
+          "evidence_id": "TYPICAL",
+          "source": "study",
+          "locator": "Table 1, typical-moisture row",
+          "supports": "Observed 120 versus 108 kWh per batch.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "| Typical moisture | 120 | 108 |"
+          },
+          "strength": "reported observation or method",
+          "limit": "Descriptive group values with no confidence intervals."
+        }
+      ],
+      "fact_bindings": [
+        {
+          "evidence_id": "HEADER",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "HEADER",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "HEADER",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 1,
+            "column": 3
+          }
+        },
+        {
+          "evidence_id": "HIGH",
+          "source_column": 1,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 1
+          }
+        },
+        {
+          "evidence_id": "HIGH",
+          "source_column": 2,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 2
+          }
+        },
+        {
+          "evidence_id": "HIGH",
+          "source_column": 3,
+          "target": {
+            "kind": "table_cell",
+            "table": 1,
+            "row": 2,
+            "column": 3
+          }
+        }
+      ]
+    },
+    {
+      "role": "limitation",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "The speed ceiling gives us a signal to log",
+        "1": "Fan-speed ceiling observed\nCausal effect still unresolved\nBatch moisture spread unavailable"
+      },
+      "claim": "Speed saturation is a plausible signal to measure, while the cause of the difference stays unresolved.",
+      "audience_takeaway": "Speed saturation is a plausible signal to measure, while the cause of the difference stays unresolved.",
+      "selection_reason": "Turn a specific operational observation into a testable risk.",
+      "visual": "Editable text in template.",
+      "notes": "The schedule reached a fan-speed ceiling in the high-moisture runs. That observation may help us choose instrumentation, but the study did not isolate the cause of the smaller energy gap. Average final moisture met target. We still need the batch-level spread to see whether maintaining the mean hid unstable batches.",
+      "transition": "Track all three outcomes in the next paired run.",
+      "seconds": 30,
+      "read_pause_seconds": 4,
+      "evidence": [
+        {
+          "evidence_id": "LIMIT",
+          "source": "study",
+          "locator": "Product and operational limits",
+          "supports": "Observed fan-speed ceiling. Causation was not established.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "During high-moisture runs the new schedule reached a fan-speed limit, but the study did not isolate the cause of the smaller energy difference."
+          },
+          "strength": "reported observation or method",
+          "limit": "Causal role unknown."
+        },
+        {
+          "evidence_id": "MOISTURE",
+          "source": "study",
+          "locator": "Product and operational limits",
+          "supports": "Mean met target, spread was not reported.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "Between-batch spread and absolute moisture values were not reported."
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        }
+      ]
+    },
+    {
+      "role": "conclusion",
+      "layout": [
+        0,
+        1
+      ],
+      "bindings": {
+        "0": "Log speed, paired energy and moisture spread",
+        "1": "Repeat high-moisture pairs\nMeasure speed saturation and batch energy\nCheck spread before changing the schedule"
+      },
+      "claim": "Collect saturation logs, paired energy and moisture spread before setting a rollout decision.",
+      "audience_takeaway": "Collect saturation logs, paired energy and moisture spread before setting a rollout decision.",
+      "selection_reason": "End with a feasible follow-up and the decision it informs.",
+      "visual": "Editable text in template.",
+      "notes": "Repeat paired runs at high moisture and record when the fan saturates, what each batch consumes, and how moisture varies across batches. Compare the energy gap within each pair. The source does not define a numerical stopping rule, so agree on an operational tolerance with the team before the follow-up starts.",
+      "transition": "",
+      "seconds": 31,
+      "read_pause_seconds": 5,
+      "evidence": [
+        {
+          "evidence_id": "NEXT",
+          "source": "study",
+          "locator": "Decision options",
+          "supports": "Proposed follow-up; no stopping rule adopted.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "A follow-up could log fan-speed saturation and paired energy at high moisture while tracking moisture spread."
+          },
+          "strength": "proposed action",
+          "limit": "Proposed action only."
+        },
+        {
+          "evidence_id": "MOISTURE",
+          "source": "study",
+          "locator": "Product and operational limits",
+          "supports": "Mean met target, spread was not reported.",
+          "locator_check": {
+            "kind": "text",
+            "quote": "Between-batch spread and absolute moisture values were not reported."
+          },
+          "strength": "reported observation or method",
+          "limit": "One pilot line."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "slide": 3,
+      "audience_concern": "Control mechanism",
+      "question": "Does the speed ceiling explain the smaller gap?",
+      "answer": "It provides a signal to instrument. The study did not isolate its effect.",
+      "boundary": "Measure saturation and paired energy together before inferring a cause.",
+      "evidence": "LIMIT · Product and operational limits",
+      "evidence_ids": [
+        "LIMIT"
+      ]
+    },
+    {
+      "slide": 4,
+      "audience_concern": "Operational planning",
+      "question": "What is the stopping threshold for the repeat trial?",
+      "answer": "The study gives no numerical threshold.",
+      "boundary": "Agree on an operational tolerance and monitor moisture spread before deciding.",
+      "evidence": "NEXT · Decision options",
+      "evidence_ids": [
+        "NEXT"
+      ]
+    },
+    {
+      "slide": 2,
+      "audience_concern": "Check typical operation",
+      "question": "How large was the typical-moisture difference?",
+      "answer": "The typical-moisture comparison was 120 versus 108 kWh per batch.",
+      "boundary": "The data are descriptive from one line and do not remove the high-moisture concern.",
+      "evidence": "TYPICAL · Table 1, typical-moisture row",
+      "evidence_ids": [
+        "TYPICAL"
+      ]
+    }
+  ],
+  "case_id": "fictional-drying-paired",
+  "mode": "create",
+  "evidence_policy": "checked",
+  "story_review": "linked",
+  "delivery_timing": {},
+  "base": "template.pptx",
+  "slide_count": 4,
+  "duration_seconds": 150,
+  "qa_reserve_seconds": 30,
+  "sources": {
+    "study": "source.md"
+  },
+  "claim_ceiling": "Descriptive, one pilot line; no established cause, confidence interval, or full-scale transfer."
+}

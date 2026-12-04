@@ -1,0 +1,10 @@
+{
+  "case_id": "fictional-bench",
+  "status": "complete",
+  "artifacts": {
+    "pptx": "briefing.pptx",
+    "pdf": "briefing.pdf",
+    "evidence": "briefing.evidence.json"
+  },
+  "uncertainty": ["One bench session. Between-session performance remains unverified."]
+}

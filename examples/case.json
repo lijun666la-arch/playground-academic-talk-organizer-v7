@@ -1,0 +1,16 @@
+{
+  "case_id": "fictional-bench",
+  "output_contract": {
+    "status": {"type": "string", "enum": ["complete", "partial"]},
+    "artifacts": {
+      "type": "object",
+      "required": ["pptx", "pdf", "evidence"],
+      "properties": {
+        "pptx": {"type": "string"},
+        "pdf": {"type": ["string", "null"]},
+        "evidence": {"type": "string"}
+      }
+    },
+    "uncertainty": {"type": "array", "items": {"type": "string"}}
+  }
+}
